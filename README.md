@@ -49,7 +49,7 @@ examples, visit:
 Experience the live version of this sample here:
 
 [Live
-Demo](https://mst2019b2.eastus.cloudapp.azure.com:8443/eviewer7-compare-document)
+Demo](https://eviewer.centralindia.cloudapp.azure.com/eviewer7-compare-document)
 
 ## License
 
